@@ -15,6 +15,8 @@ import {
   BookOpen,
   ArrowRight,
   Search,
+  HardHat,
+  Sun,
 } from "lucide-react";
 import { useState } from "react";
 import InquiryForm from "@/components/InquiryForm";
@@ -149,6 +151,28 @@ const productCategories: ProductCategory[] = [
       { name: "Registers", specs: "200-500 pages, bound" },
       { name: "Ledgers", specs: "Account books, columnar" },
       { name: "Log Books", specs: "Visitor, stock, movement" },
+    ],
+  },
+  {
+    id: "engineering-solutions",
+    icon: HardHat,
+    name: "Engineering Solutions",
+    description: "Civil contracts, government works, building construction, and road development.",
+    items: [
+      { name: "Civil Contracting", specs: "Excavations, structural concrete, foundations" },
+      { name: "Govt. Tender Projects", specs: "Compliant A-grade execution, municipal & central works" },
+      { name: "Infrastructure Development", specs: "Asphalt roads, drains, retaining structures" },
+    ],
+  },
+  {
+    id: "solar-solutions",
+    icon: Sun,
+    name: "Solar Solutions",
+    description: "High-efficiency tier-1 solar panel installations for houses, apartments, and farms.",
+    items: [
+      { name: "Rooftop Solar", specs: "Net-metering, monocrystalline arrays for homes" },
+      { name: "Commercial & Apartment Solar", specs: "Common load offset, shared grid sync" },
+      { name: "Agricultural Solar", specs: "Solar water pumps, off-grid microgrids" },
     ],
   },
 ];

@@ -4,6 +4,7 @@ import { Building2, Mail, Phone, MapPin, FileDown, ChevronRight } from "lucide-r
 const quickLinks = [
   { href: "/about", label: "About Us" },
   { href: "/products", label: "Products" },
+  { href: "/engineering-infrastructure", label: "Engineering & Solar" },
   { href: "/why-choose-us", label: "Why Choose Us" },
   { href: "/clients", label: "Clients" },
   { href: "/quality", label: "Quality & Sourcing" },
