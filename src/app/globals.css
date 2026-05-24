@@ -1,26 +1,51 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-navy: #0B2C5F;
+  --color-navy-light: #174EA6;
+  --color-gray-light: #F5F7FA;
+  --color-gold: #D4AF37;
+  --font-sans: 'Inter', sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-gray-800 antialiased;
+  }
+  ::selection {
+    @apply bg-navy-light/20 text-navy;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 rounded-lg bg-navy px-6 py-3 font-semibold text-white transition-all duration-300 hover:bg-navy-light hover:shadow-lg hover:shadow-navy/20 active:scale-[0.98];
+  }
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 rounded-lg border-2 border-navy bg-transparent px-6 py-3 font-semibold text-navy transition-all duration-300 hover:bg-navy hover:text-white hover:shadow-lg active:scale-[0.98];
+  }
+  .btn-outline-light {
+    @apply inline-flex items-center gap-2 rounded-lg border-2 border-white/30 bg-white/10 px-6 py-3 font-semibold text-white backdrop-blur-sm transition-all duration-300 hover:bg-white hover:text-navy active:scale-[0.98];
+  }
+  .card {
+    @apply rounded-2xl bg-white p-6 shadow-sm transition-all duration-300 hover:shadow-lg;
+  }
+  .card-hover {
+    @apply rounded-2xl bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+  .gradient-navy {
+    @apply bg-gradient-to-br from-navy via-navy-light to-navy;
+  }
+  .gradient-section {
+    @apply bg-gradient-to-br from-gray-light via-white to-gray-light;
+  }
+  .section-padding {
+    @apply px-4 py-16 sm:px-6 sm:py-24 lg:px-8;
+  }
+  .container-wide {
+    @apply mx-auto max-w-7xl;
+  }
 }
