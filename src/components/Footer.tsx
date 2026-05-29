@@ -44,10 +44,14 @@ export default function Footer() {
               for government entities across India.
             </p>
             <div className="mt-6 flex gap-3">
-              <button className="flex items-center gap-2 rounded-lg border border-white/20 bg-white/10 px-4 py-2 text-xs font-medium text-white transition hover:bg-white hover:text-navy">
+              <a
+                href="/profile/SScontract_Profile.pdf"
+                download
+                className="inline-flex items-center gap-2 rounded-lg border border-white/20 bg-white/10 px-4 py-2 text-xs font-medium text-white transition hover:bg-white hover:text-navy"
+              >
                 <FileDown className="h-4 w-4" />
                 Download Profile
-              </button>
+              </a>
             </div>
           </div>
 
@@ -102,11 +106,11 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="mailto:Sscontractors26@gmail.com"
+                  href="mailto:sscontractors26@gmail.com"
                   className="flex items-center gap-3 text-sm text-white/70 transition hover:text-white"
                 >
                   <Mail className="h-4 w-4 shrink-0 text-gold" />
-                  Sscontractors26@gmail.com
+                  sscontractors26@gmail.com
                 </a>
               </li>
               <li>

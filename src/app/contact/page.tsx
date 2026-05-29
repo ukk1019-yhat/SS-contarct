@@ -92,10 +92,10 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-bold text-navy">Email</h3>
                     <a
-                      href="mailto:Sscontractors26@gmail.com"
+                      href="mailto:sscontractors26@gmail.com"
                       className="mt-1 block text-sm text-navy-light transition hover:text-navy"
                     >
-                      Sscontractors26@gmail.com
+                      sscontractors26@gmail.com
                     </a>
                   </div>
                 </div>
@@ -301,7 +301,7 @@ export default function ContactPage() {
                 Call Us Now
               </a>
               <a
-                href="mailto:Sscontractors26@gmail.com"
+                href="mailto:sscontractors26@gmail.com"
                 className="btn-outline-light"
               >
                 <Mail className="h-4 w-4" />
